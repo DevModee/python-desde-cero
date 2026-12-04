@@ -15,7 +15,8 @@ aprovecha esto para ir viendo git (control de versiones) al mismo tiempo, porque
 - [02-condicionales](02-condicionales/README.md)
 - [03-bucles](03-bucles/README.md)
 - [04-strings-y-listas](04-strings-y-listas/README.md)
+- [05-funciones](05-funciones/README.md)
+- [06-diccionarios-y-tuplas](06-diccionarios-y-tuplas/README.md)
+- [07-archivos-y-errores](07-archivos-y-errores/README.md)
 
 en cada carpeta hay un readme corto con la explicacion, un `ejemplos.py` para correr y un `ejercicios.py`. las respuestas estan aparte en [soluciones/](soluciones/).
-
-despues de tener esto claro conviene seguir con funciones (`def` y `return`), diccionarios, archivos txt/csv y `try / except`.
